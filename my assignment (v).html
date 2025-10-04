@@ -1,0 +1,65 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><html>
+<head>
+    <title>Feedback Form</title>
+</head>
+<body>
+
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend>Login details</legend>
+            <table cellpadding="4" cellspacing="2" border="0">
+                <tr>
+                    <td><label for="name">Name:</label></td>
+                    <td><input type="text" id="name" name="name"></td>
+                </tr>
+                <tr>
+                    <td><label for="email">Email:</label></td>
+                    <td><input type="email" id="email" name="email"></td>
+                </tr>
+                <tr>
+                    <td><label for="password">Password:</label></td>
+                    <td><input type="password" id="password" name="password"></td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <fieldset>
+            <legend>Your feedback</legend>
+            <p>Please check all the emotions that apply to you:</p>
+            
+            <table cellpadding="2" cellspacing="2" border="0">
+                <tr>
+                    <td><label for="emotion_angry">Angry</label></td>
+                    <td><input type="checkbox" id="emotion_angry" name="emotion" value="angry"></td>
+                </tr>
+                <tr>
+                    <td><label for="emotion_sad">Sad</label></td>
+                    <td><input type="checkbox" id="emotion_sad" name="emotion" value="sad"></td>
+                </tr>
+                <tr>
+                    <td><label for="emotion_happy">Happy</label></td>
+                    <td><input type="checkbox" id="emotion_happy" name="emotion" value="happy"></td>
+                </tr>
+                <tr>
+                    <td><label for="emotion_ambivalent">Ambivalent</label></td>
+                    <td><input type="checkbox" id="emotion_ambivalent" name="emotion" value="ambivalent"></td>
+                </tr>
+            </table>
+
+            <br>
+            
+            <p>How satisfied were you with our service?</p>
+            
+            <table cellpadding="2" cellspacing="2" border="0">
+                 <tr>
+                    <td><label for="very_satisfied">Very satisfied</label></td>
+                    <td><input type="radio" id="very_satisfied" name="satisfaction" value="very_satisfied"></td>
+                </tr>
+                </table>
+        </fieldset>
+        
+        </form>
+
+</body>
+</html>

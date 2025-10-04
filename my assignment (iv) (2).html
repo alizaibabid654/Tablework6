@@ -1,0 +1,57 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><html>
+<head>
+    <title>Form Example</title>
+</head>
+<body>
+
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend>Login</legend>
+            <label for="username">Username*</label><br>
+            <input type="text" id="username" name="username" size="25">
+            <br><br>
+            <label for="password">Password*</label><br>
+            <input type="password" id="password" name="password" size="25">
+        </fieldset>
+
+        <fieldset>
+            <legend>Gender*</legend>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Programming Skill</legend>
+            <input type="checkbox" id="java" name="skill" value="java">
+            <label for="java">Java</label>
+            <input type="checkbox" id="cpp" name="skill" value="cpp" checked>
+            <label for="cpp">C++</label>
+            <input type="checkbox" id="csharp" name="skill" value="csharp">
+            <label for="csharp">C#</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Fruit</legend>
+            <label for="fruit">Choose a fruit:</label>
+            <select id="fruit" name="fruit">
+                <option value="banana" selected>Banana</option>
+                <option value="apple">Apple</option>
+                <option value="orange">Orange</option>
+                <option value="grape">Grape</option>
+            </select>
+        </fieldset>
+
+        <br>
+        <textarea name="comment" rows="6" cols="40" placeholder="Enter your comment here"></textarea>
+        <br><br>
+
+        <input type="submit" value="SEND">
+        <input type="reset" value="RESET">
+
+    </form>
+
+</body>
+</html>
